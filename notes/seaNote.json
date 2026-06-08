@@ -1,0 +1,23 @@
+{
+    "songName": "In The Sea",
+    "bpm": 71,
+    "type" : "module",
+    "notes": [
+      { "time": 0.377, "type": "j" , "duration": 3},
+      { "time": 0.809, "type": "f" , "duration": 3},
+      { "time": 1.078, "type": "d" , "duration": 3},
+      { "time": 1.589, "type": "k" , "duration": 3},
+      { "time": 1.908, "type": "j" , "duration": 3},
+      { "time": 2.515, "type": "f" , "duration": 3},
+      { "time": 2.757, "type": "j" , "duration": 3},
+      { "time": 3.048, "type": "k" , "duration": 3},
+      { "time": 3.304, "type": "d" , "duration": 3},
+      { "time": 3.641, "type": "j" , "duration": 3},
+      { "time": 5.013, "type": "k" , "duration": 3},
+      { "time": 6.005, "type": "d" , "duration": 3},
+      { "time": 6.822, "type": "k" , "duration": 3},
+      { "time": 7.824, "type": "f" , "duration": 3},
+      { "time": 8.148, "type": "j" , "duration": 3},
+      { "time": 8.759, "type": "k" , "duration": 3}
+    ]
+    }

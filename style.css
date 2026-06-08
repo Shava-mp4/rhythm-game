@@ -1,0 +1,62 @@
+html {
+    background-color: black;
+    color: lightgray;
+    text-align: center;
+}
+
+h1 {
+    font-size: 80px;
+    padding-top: 150px;
+}
+
+
+p {
+    font-size: 20px;
+    margin-top: -40px;
+}
+
+#song_select{
+    padding: 10px;
+    border: none;
+    background-color: transparent;
+    color: lightgray;
+    font-size: 20px;
+    
+}
+
+button {
+    font-size: 20px;
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 20px;
+    border-color: #424242;
+    border-width: 2px;
+}
+
+button:hover {
+    background-color: #424242;
+    cursor: pointer;
+    border-color: lightgray;
+}
+
+a {
+    text-decoration: none;
+    color: "black";
+}
+
+a:hover {
+    color: lightgray;
+}
+
+#quit {
+    background-color: transparent;
+    color: lightgray;
+    border: none;
+    text-align: end;
+}
+
+#myCanvas {
+    border: 3px solid lightgray;
+    /* transform: perspective(400px) rotateX(25deg);
+    margin: -100px; */
+}
